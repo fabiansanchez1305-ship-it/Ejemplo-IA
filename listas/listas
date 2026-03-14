@@ -1,0 +1,35 @@
+from objetopersona import persona
+
+semana = ["domingo","lunes","martes","miercoles","jueves","viernes","sabado"]
+print(semana[0])
+print(semana[0:3])
+semana.append("sabado")
+print(semana)
+#ciclo for, me permite reconocer la lista elemento por elemento
+for dia in semana: 
+    print("Hoy es dia: ",dia)
+
+    calificaciones = [2,3,4,5,1,2,8]
+
+    print(len(calificaciones))
+
+    promedio = 0
+
+    for nota in calificaciones:
+        print(nota*0.2)
+        promedio = promedio + (nota*0.2)
+        print("el pronedio es:",promedio)
+
+        listanumeros = [3,7,9,23,12,52]
+        sumatoria = 0
+        for numero in listanumeros:
+            sumatoria = sumatoria + numero
+            print(sumatoria)
+
+listapersonas = []
+persona1 = persona(1057,"andres",31,555,"sogamoso")
+persona2 = persona(123,"angelica",30,3333,"duitama")
+listapersonas.append(persona1.to_json())            
+listapersonas.append(persona2.to_json())
+print(listapersonas)
+
